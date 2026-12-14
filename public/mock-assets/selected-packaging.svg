@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f8f7f4"/>
+  <rect x="66" y="54" width="668" height="492" rx="4" fill="#efe9dd"/>
+  <path d="M251 153 405 100l151 53v294l-151 52-154-52z" fill="#d5bb94"/>
+  <path d="m405 100 151 53v294l-151 52z" fill="#c6a579"/>
+  <path d="M251 153 405 207l151-54" fill="none" stroke="#9e8058" stroke-width="3"/>
+  <path d="M251 153v294l154 52V207" fill="none" stroke="#9e8058" stroke-width="3"/>
+  <path d="M300 226h103v126H300z" fill="#f8f7f4"/>
+  <path d="M317 251h69m-69 15h49m-49 15h58" stroke="#292929" stroke-width="4"/>
+  <circle cx="352" cy="319" r="17" fill="#e99a61"/>
+  <path d="M431 232h77v105h-77z" fill="#e99a61"/>
+  <text x="445" y="274" fill="#292929" font-family="Georgia,serif" font-size="19" font-weight="700">PANEN</text>
+  <text x="445" y="298" fill="#292929" font-family="Georgia,serif" font-size="19" font-weight="700">PAGI</text>
+  <path d="M456 314h28" stroke="#292929" stroke-width="2"/>
+  <text x="93" y="501" fill="#77736f" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">PACKAGING STUDY / 03</text>
+</svg>

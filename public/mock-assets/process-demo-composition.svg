@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#F8F7F4"/>
+  <rect x="28" y="28" width="584" height="364" rx="4" fill="#FFFFFF" stroke="#EAE7E2"/>
+  <rect x="72" y="72" width="496" height="276" fill="#F8F7F4" stroke="#EAE7E2"/>
+  <rect x="100" y="100" width="196" height="196" fill="#292929"/>
+  <text x="126" y="238" fill="#FFFFFF" font-family="Georgia, serif" font-size="76" font-weight="700" letter-spacing="-4">RB</text>
+  <rect x="324" y="100" width="216" height="112" fill="#E99A61"/>
+  <rect x="324" y="232" width="104" height="64" fill="#F4C39E"/>
+  <path d="M452 244H540M452 258H524M452 272H534" stroke="#77736F" stroke-width="3"/>
+  <text x="72" y="62" fill="#77736F" font-family="Manrope, sans-serif" font-size="12" font-weight="700" letter-spacing="2">DEMO / COMPOSITION 02</text>
+</svg>

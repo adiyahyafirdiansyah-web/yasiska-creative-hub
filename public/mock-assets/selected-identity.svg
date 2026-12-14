@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f8f7f4"/>
+  <path d="M0 0h800v600H0z" fill="url(#grid)"/>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#eae7e2" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="76" y="72" width="648" height="456" rx="3" fill="#fff" stroke="#eae7e2"/>
+  <rect x="112" y="108" width="220" height="220" fill="#292929"/>
+  <circle cx="478" cy="218" r="110" fill="#e99a61"/>
+  <path d="M368 328h220v164H368z" fill="#f4c39e"/>
+  <path d="M112 364h220v128H112z" fill="#f8f7f4" stroke="#eae7e2"/>
+  <path d="M148 408h148M148 430h112M148 452h128" stroke="#77736f" stroke-width="4"/>
+  <text x="144" y="254" fill="#fff" font-family="Georgia,serif" font-size="66" font-weight="700">RB</text>
+  <text x="397" y="382" fill="#292929" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">RUANG BENTUK</text>
+  <text x="112" y="514" fill="#77736f" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">IDENTITY / SYSTEM 01</text>
+</svg>

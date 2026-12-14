@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#F8F7F4"/>
+  <rect x="28" y="28" width="584" height="364" rx="4" fill="#FFFFFF" stroke="#EAE7E2"/>
+  <path d="M56 88H584M56 144H584M56 200H584M56 256H584M56 312H584M56 368H584M112 56V368M168 56V368M224 56V368M280 56V368M336 56V368M392 56V368M448 56V368M504 56V368M560 56V368" stroke="#EAE7E2" stroke-width="1"/>
+  <rect x="112" y="144" width="168" height="168" fill="#292929"/>
+  <rect x="336" y="88" width="112" height="112" fill="#F4C39E"/>
+  <rect x="392" y="256" width="168" height="56" fill="#E99A61"/>
+  <circle cx="504" cy="144" r="28" fill="#F4C39E"/>
+  <text x="56" y="72" fill="#77736F" font-family="Manrope, sans-serif" font-size="12" font-weight="700" letter-spacing="2">DEMO / FORM STUDY 01</text>
+</svg>

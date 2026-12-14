@@ -1,0 +1,298 @@
+import type {
+  Creator,
+  MadingPost,
+  Work,
+  WorkCategoryId,
+  WorkCreator,
+} from "../types";
+
+type MockWorkCategory = {
+  id: WorkCategoryId;
+  label: string;
+};
+
+export const mockWorkCategories: readonly MockWorkCategory[] = [
+  { id: "category-demo-01", label: "Desain Grafis" },
+  { id: "category-demo-02", label: "Ilustrasi" },
+  { id: "category-demo-03", label: "Fotografi" },
+  { id: "category-demo-04", label: "Motion" },
+  { id: "category-demo-05", label: "Kemasan" },
+  { id: "category-demo-06", label: "Penulisan" },
+  { id: "category-demo-07", label: "Penelitian" },
+];
+
+export const mockCreators: Creator[] = [
+  {
+    id: "creator-demo-01",
+    name: "Nara Pradipta",
+    class: "XI DKV 1",
+    photo: "/mock-assets/student-demo-avatar.svg",
+    bio: "Mengeksplorasi bentuk dan ritme untuk membangun identitas visual yang mudah dikenali.",
+    interests: ["Desain Grafis", "Tipografi"],
+  },
+  {
+    id: "creator-demo-02",
+    name: "Kirana Maheswari",
+    class: "X DKV 2",
+    interests: ["Ilustrasi", "Penulisan"],
+  },
+  {
+    id: "creator-demo-03",
+    name: "Raka Adinata",
+    class: "XII DKV 1",
+    interests: ["Fotografi", "Kemasan"],
+  },
+  {
+    id: "creator-demo-04",
+    name: "Alya Sasmita",
+    class: "XI DKV 2",
+    interests: ["Penelitian", "Motion"],
+  },
+];
+
+export const mockWorks: Work[] = [
+  {
+    id: "work-demo-01",
+    title: "Ruang Bentuk",
+    description: "Eksplorasi identitas visual yang dibangun dari bentuk dasar.",
+    createdAt: "2026-10-28T09:00:00.000Z",
+    categoryIds: ["category-demo-01"],
+    assets: [
+      {
+        id: "asset-demo-01",
+        workId: "work-demo-01",
+        roles: ["cover", "final"],
+        format: "image",
+        title: "Identitas visual",
+        source: "/mock-assets/selected-identity.svg",
+        order: 1,
+      },
+      {
+        id: "asset-demo-02",
+        workId: "work-demo-01",
+        roles: ["process"],
+        format: "image",
+        title: "Eksplorasi bidang",
+        source: "/mock-assets/process-demo-exploration.svg",
+        order: 2,
+      },
+      {
+        id: "asset-demo-03",
+        workId: "work-demo-01",
+        roles: ["attachment"],
+        format: "text",
+        title: "Catatan konsep",
+        source: "Sistem tanda modular dengan bidang geometris.",
+        order: 3,
+      },
+    ],
+  },
+  {
+    id: "work-demo-02",
+    title: "Kebun di Sore Hari",
+    description: "Ilustrasi suasana kebun dengan warna hangat dan bentuk berlapis.",
+    createdAt: "2026-10-26T09:00:00.000Z",
+    categoryIds: ["category-demo-02"],
+    assets: [
+      {
+        id: "asset-demo-04",
+        workId: "work-demo-02",
+        roles: ["cover", "final"],
+        format: "image",
+        title: "Ilustrasi utama",
+        source: "/mock-assets/selected-illustration.svg",
+        order: 1,
+      },
+    ],
+  },
+  {
+    id: "work-demo-03",
+    title: "Panen Pagi",
+    description: "Konsep kemasan sederhana dengan fokus pada bentuk dan label.",
+    createdAt: "2026-10-21T09:00:00.000Z",
+    categoryIds: ["category-demo-05"],
+    assets: [
+      {
+        id: "asset-demo-05",
+        workId: "work-demo-03",
+        roles: ["cover", "final"],
+        format: "image",
+        title: "Konsep kemasan",
+        source: "/mock-assets/selected-packaging.svg",
+        order: 1,
+      },
+      {
+        id: "asset-demo-06",
+        workId: "work-demo-03",
+        roles: ["attachment"],
+        format: "video",
+        title: "Demo proses perakitan",
+        source: "demo-video-asset-06",
+        order: 2,
+      },
+      {
+        id: "asset-demo-07",
+        workId: "work-demo-03",
+        roles: ["attachment"],
+        format: "document",
+        title: "Spesifikasi kemasan",
+        source: "demo-document-asset-07",
+        order: 3,
+      },
+      {
+        id: "asset-demo-08",
+        workId: "work-demo-03",
+        roles: ["attachment"],
+        format: "link",
+        title: "Referensi proyek",
+        source: "demo-link-asset-08",
+        order: 4,
+      },
+    ],
+  },
+  {
+    id: "work-demo-04",
+    title: "Cerita Serat",
+    description: "Catatan kolaboratif tentang material dan praktik kreatif.",
+    createdAt: "2026-11-02T09:00:00.000Z",
+    categoryIds: ["category-demo-06", "category-demo-07"],
+    assets: [
+      {
+        id: "asset-demo-09",
+        workId: "work-demo-04",
+        roles: ["final"],
+        format: "text",
+        title: "Tulisan",
+        source: "Catatan demonstrasi tentang serat, material, dan proses berkarya.",
+        order: 1,
+      },
+      {
+        id: "asset-demo-10",
+        workId: "work-demo-04",
+        roles: ["attachment"],
+        format: "audio",
+        title: "Wawancara demo",
+        source: "demo-audio-asset-10",
+        order: 2,
+      },
+    ],
+  },
+];
+
+export const mockWorkCreators: WorkCreator[] = [
+  {
+    id: "work-creator-demo-01",
+    workId: "work-demo-01",
+    creatorId: "creator-demo-01",
+  },
+  {
+    id: "work-creator-demo-02",
+    workId: "work-demo-02",
+    creatorId: "creator-demo-02",
+  },
+  {
+    id: "work-creator-demo-03",
+    workId: "work-demo-03",
+    creatorId: "creator-demo-01",
+    contribution: "Perancangan identitas visual",
+  },
+  {
+    id: "work-creator-demo-04",
+    workId: "work-demo-03",
+    creatorId: "creator-demo-03",
+    contribution: "Eksplorasi kemasan",
+  },
+  {
+    id: "work-creator-demo-05",
+    workId: "work-demo-04",
+    creatorId: "creator-demo-02",
+    contribution: "Penulisan",
+  },
+  {
+    id: "work-creator-demo-06",
+    workId: "work-demo-04",
+    creatorId: "creator-demo-04",
+    contribution: "Penelitian",
+  },
+];
+
+export const mockMadingPosts: MadingPost[] = [
+  {
+    id: "mading-demo-agenda-01",
+    slug: "ruang-cetak-terbuka",
+    title: "Ruang Cetak Terbuka",
+    category: "Agenda",
+    content: "Sesi berbagi proses cetak dan eksplorasi visual.",
+    status: "published",
+    authorId: "admin-demo",
+    eventDate: "2026-11-18",
+    location: "Studio DKV",
+    publishedAt: "2026-11-10T09:00:00.000Z",
+    createdAt: "2026-11-09T09:00:00.000Z",
+    updatedAt: "2026-11-10T09:00:00.000Z",
+  },
+  {
+    id: "mading-demo-opportunity-02",
+    slug: "panggilan-karya-visual",
+    title: "Panggilan Karya Visual",
+    category: "Kesempatan",
+    content: "Kesempatan untuk mengirimkan eksplorasi visual pilihan.",
+    status: "published",
+    authorId: "admin-demo",
+    deadline: "2026-11-28",
+    publishedAt: "2026-11-08T09:00:00.000Z",
+    createdAt: "2026-11-07T09:00:00.000Z",
+    updatedAt: "2026-11-08T09:00:00.000Z",
+  },
+  {
+    id: "mading-demo-opportunity-04",
+    slug: "panggilan-karya-visual-2027",
+    title: "Panggilan Karya Visual 2027",
+    category: "Kesempatan",
+    content:
+      "Kirimkan eksplorasi visual bertema keseharian untuk dipertimbangkan dalam agenda pameran DKV. Karya dapat berupa ilustrasi, fotografi, atau identitas visual.",
+    status: "published",
+    authorId: "admin-demo",
+    deadline: "2027-01-15",
+    organizer: "Departemen DKV SMK Yasiska",
+    publishedAt: "2026-12-05T09:00:00.000Z",
+    createdAt: "2026-12-04T09:00:00.000Z",
+    updatedAt: "2026-12-05T09:00:00.000Z",
+  },
+  {
+    id: "mading-demo-achievement-03",
+    slug: "apresiasi-karya-muda",
+    title: "Apresiasi Karya Muda",
+    category: "Prestasi",
+    content: "Catatan apresiasi untuk proses berkarya dan eksplorasi siswa.",
+    status: "published",
+    authorId: "admin-demo",
+    publishedAt: "2026-11-05T09:00:00.000Z",
+    createdAt: "2026-11-04T09:00:00.000Z",
+    updatedAt: "2026-11-05T09:00:00.000Z",
+  },
+  {
+    id: "mading-demo-article-05",
+    slug: "membaca-ritme-dalam-komposisi",
+    title: "Membaca Ritme dalam Komposisi",
+    category: "Artikel",
+    content:
+      "Ritme visual membantu mata bergerak dan menemukan hubungan antarbentuk. Pengulangan tidak harus seragam; perubahan skala dan jarak dapat memberi jeda pada komposisi.\n\nDalam latihan studio, siswa menguji susunan bidang sederhana untuk melihat bagaimana keseimbangan dan aksen muncul dari keputusan kecil.",
+    status: "published",
+    authorId: "admin-demo",
+    publishedAt: "2026-12-06T09:00:00.000Z",
+    createdAt: "2026-12-05T09:00:00.000Z",
+    updatedAt: "2026-12-06T09:00:00.000Z",
+  },
+  {
+    id: "mading-demo-article-draft-06",
+    slug: "catatan-studio-draft",
+    title: "Catatan Studio (Draft)",
+    category: "Artikel",
+    content: "Catatan yang belum dipublikasikan.",
+    status: "draft",
+    authorId: "admin-demo",
+    createdAt: "2026-12-07T09:00:00.000Z",
+    updatedAt: "2026-12-07T09:00:00.000Z",
+  },
+];

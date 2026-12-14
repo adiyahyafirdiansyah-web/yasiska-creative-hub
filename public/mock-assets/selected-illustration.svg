@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f3eee4"/>
+  <rect x="44" y="42" width="712" height="516" rx="4" fill="#e8eadc"/>
+  <circle cx="590" cy="174" r="78" fill="#e99a61"/>
+  <path d="M0 438c119-75 217-39 327-92s233-12 473-105v359H0z" fill="#b5bd91"/>
+  <path d="M83 450c27-109 73-163 139-202-17 72-26 142-18 205" fill="#55735a"/>
+  <path d="M232 453c-6-111 21-190 85-251 2 92 20 163 66 242" fill="#385a50"/>
+  <path d="M111 375c-40-58-42-102-20-140 47 39 68 75 69 132m121-98c-12-66 2-105 39-129 25 51 27 94 5 139m75 157c35-72 72-101 121-105-14 68-45 114-95 137" fill="#78926a"/>
+  <path d="M0 498h800v102H0z" fill="#d8b47d"/>
+  <path d="M545 462h124v96H545z" fill="#e5cba0"/>
+  <path d="M567 462v-32h80v32" fill="none" stroke="#a56d43" stroke-width="7"/>
+  <text x="76" y="101" fill="#292929" font-family="Georgia,serif" font-size="36" font-style="italic">kebun sore</text>
+  <text x="78" y="130" fill="#77736f" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">A STUDY IN WARM LIGHT</text>
+</svg>
